@@ -1,4 +1,4 @@
-== NATIVES
+== Natives
 
  /**
  * Return the current mod index based on JSON position.
@@ -66,7 +66,7 @@
  */
  native mm_force_votemod();
 
-== FORWARDS
+== Forwards
 
  /**
  * Called when a votemod gets started
