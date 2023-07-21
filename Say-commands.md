@@ -1,4 +1,3 @@
-# Say Commands
 * [recentmods](#recentmods)
 * [recentmaps](#recentmaps)
 * [currentmod](#currentmod)
