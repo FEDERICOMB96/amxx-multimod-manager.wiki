@@ -170,5 +170,12 @@
  */
  forward multimod_admin_force_votemod(const iAdminId);
 
+/**
+ * Called when an admin or server console forces a map restart
+ *
+ * @param iAdminId      Admin index, 0 if server console
+ */
+forward multimod_admin_restart_map(const iAdminId);
+
 
 
